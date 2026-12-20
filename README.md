@@ -24,8 +24,14 @@ An interactive Power BI dashboard designed to analyze financial performance and 
 - Charts and visualizations
 - Interactive slicers and filters
 
-## Project File
-- [Finsight Finance Analysis.pbix](Finsight%20Finance%20Analysis.pbix)
 
-- [finance_transactions.csv]
+## Project Files
+
+- Finsight Finance Analysis.pbix
+
+- finance_transactions.csv
+
+
+
+
 
